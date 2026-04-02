@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curio — Facts Worth Knowing</title>
+  <meta name="description" content="Type any topic. Get fascinating facts you didn't know, told your way. Five tones. Endless wonder.">
+
+  <!-- Safari Smart App Banner -->
+  <meta name="apple-itunes-app" content="app-id=6760915812">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Curio — Facts Worth Knowing">
+  <meta property="og:description" content="Type any topic. Get fascinating facts in seconds. Five unique tones. Feed your curiosity.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Curio">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Curio — Facts Worth Knowing">
+  <meta name="twitter:description" content="Type any topic. Get fascinating facts in seconds. Five unique tones.">
+  <meta name="twitter:image" content="assets/og-image.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+</head>
+<body>
+
+  <!--
+    IMAGES TO ADD:
+    assets/app-icon.png                 App icon (72x72 or larger)
+    assets/og-image.png                 Open Graph social image (1200x630)
+    assets/screenshots/en/hero.png      English home screen
+    assets/screenshots/es/hero.png      Spanish home screen
+  -->
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">Curio</a>
+      <div class="nav__actions">
+        <div class="lang-toggle">
+          <button class="lang-toggle__btn active" data-lang="en">EN</button>
+          <button class="lang-toggle__btn" data-lang="es">ES</button>
+        </div>
+        <button class="nav__cta" id="nav-cta">
+          <span class="lang-en">Download</span>
+          <span class="lang-es">Descargar</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__decor hero__decor--1"></div>
+    <div class="hero__decor hero__decor--2"></div>
+    <div class="hero__decor hero__decor--3"></div>
+
+    <div class="hero__grid container">
+      <div class="hero__copy">
+        <img src="assets/app-icon.png" alt="Curio" class="hero__app-icon hero-enter hero-enter-1" width="72" height="72">
+
+        <h1 class="hero__title hero-enter hero-enter-2">
+          <span class="lang-en">Type anything.<br>Learn something<br>you <em>didn't know.</em></span>
+          <span class="lang-es">Escribe lo que sea.<br>Aprende algo<br>que <em>no sabías.</em></span>
+        </h1>
+
+        <p class="hero__subtitle hero-enter hero-enter-3">
+          <span class="lang-en">Curio turns your curiosity into fascinating discoveries. Three handpicked facts on any topic, delivered in the tone you choose.</span>
+          <span class="lang-es">Curio convierte tu curiosidad en descubrimientos fascinantes. Tres datos seleccionados sobre cualquier tema, entregados en el tono que elijas.</span>
+        </p>
+
+        <div class="hero__buttons hero-enter hero-enter-4">
+          <a href="https://apps.apple.com/app/id6760915812" class="store-badge" target="_blank" rel="noopener">
+            <img src="assets/app-store-badge.svg" alt="Download on the App Store" width="156" height="52">
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=dev.armandojimenez.curio" class="store-badge" target="_blank" rel="noopener">
+            <img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="174" height="52">
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__visual hero-enter hero-enter-5">
+        <div class="hero__screenshot">
+          <img src="assets/screenshots/en/hero.png" alt="Curio app home screen" class="lang-en">
+          <img src="assets/screenshots/es/hero.png" alt="Pantalla principal de Curio" class="lang-es">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE DEMO -->
+  <section class="demo-section section--tinted" id="demo">
+    <div class="container container--narrow">
+      <div class="section__center">
+        <div class="section__label reveal">
+          <span class="lang-en">See it in action</span>
+          <span class="lang-es">Míralo en acción</span>
+        </div>
+        <h2 class="section__title reveal">
+          <span class="lang-en">Try the <em>magic</em></span>
+          <span class="lang-es">Prueba la <em>magia</em></span>
+        </h2>
+        <p class="section__subtitle reveal">
+          <span class="lang-en">Watch how a simple question becomes a window into the world.</span>
+          <span class="lang-es">Mira cómo una simple pregunta se convierte en una ventana al mundo.</span>
+        </p>
+      </div>
+
+      <div class="demo reveal" id="demo-widget">
+        <div class="demo__header">
+          <div class="demo__topic-label">
+            <span class="lang-en">Topic</span>
+            <span class="lang-es">Tema</span>
+          </div>
+          <div class="demo__topic-text" id="demo-topic-text"></div>
+        </div>
+
+        <div class="demo__tone-row">
+          <div class="demo__tone-label">
+            <span class="lang-en">Tone</span>
+            <span class="lang-es">Tono</span>
+          </div>
+          <div class="demo__tone-chip" id="demo-tone-chip"></div>
+        </div>
+
+        <button class="demo__btn" id="demo-btn">
+          <span class="demo__btn-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <span class="demo__btn-label" id="demo-btn-label">
+            <span class="lang-en">Discover</span>
+            <span class="lang-es">Descubrir</span>
+          </span>
+        </button>
+
+        <div class="demo__facts" id="demo-facts"></div>
+
+        <button class="demo__again" id="demo-again">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+          <span class="lang-en">Try another topic</span>
+          <span class="lang-es">Probar otro tema</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TONES SHOWCASE -->
+  <section class="section" id="tones">
+    <div class="container">
+      <div class="section__center">
+        <div class="section__label reveal">
+          <span class="lang-en">Five tones</span>
+          <span class="lang-es">Cinco tonos</span>
+        </div>
+        <h2 class="section__title reveal">
+          <span class="lang-en">Same topic. Five <em>perspectives.</em></span>
+          <span class="lang-es">Mismo tema. Cinco <em>perspectivas.</em></span>
+        </h2>
+        <p class="section__subtitle reveal">
+          <span class="lang-en">Every topic feels different through a new lens. Choose the voice that fits your mood.</span>
+          <span class="lang-es">Cada tema se siente diferente a través de un nuevo lente. Elige la voz que combine con tu ánimo.</span>
+        </p>
+      </div>
+
+      <div class="tones reveal">
+        <div class="tones__tabs" id="tones-tabs">
+          <button class="tones__tab active" data-tone="curious">
+            <span class="lang-en">Curious</span>
+            <span class="lang-es">Curioso</span>
+          </button>
+          <button class="tones__tab" data-tone="playful">
+            <span class="lang-en">Playful</span>
+            <span class="lang-es">Juguetón</span>
+          </button>
+          <button class="tones__tab" data-tone="scholarly">
+            <span class="lang-en">Scholarly</span>
+            <span class="lang-es">Erudito</span>
+          </button>
+          <button class="tones__tab" data-tone="witty">
+            <span class="lang-en">Witty</span>
+            <span class="lang-es">Ingenioso</span>
+          </button>
+          <button class="tones__tab" data-tone="poetic">
+            <span class="lang-en">Poetic</span>
+            <span class="lang-es">Poético</span>
+          </button>
+        </div>
+
+        <div class="tones__card">
+          <div class="tones__card-topic">
+            <span class="lang-en">Topic: <strong>Honey</strong></span>
+            <span class="lang-es">Tema: <strong>Miel</strong></span>
+          </div>
+          <div class="tones__card-divider"></div>
+          <p class="tones__card-text" id="tones-text"></p>
+          <div class="tones__card-meta" id="tones-meta"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section section--tinted" id="features">
+    <div class="container">
+      <div class="section__center">
+        <div class="section__label reveal">
+          <span class="lang-en">Features</span>
+          <span class="lang-es">Características</span>
+        </div>
+        <h2 class="section__title reveal">
+          <span class="lang-en">Built for the curious</span>
+          <span class="lang-es">Hecho para los curiosos</span>
+        </h2>
+        <p class="section__subtitle reveal">
+          <span class="lang-en">Simple by design. Addictive by nature.</span>
+          <span class="lang-es">Simple por diseño. Adictivo por naturaleza.</span>
+        </p>
+      </div>
+
+      <div class="features-grid reveal-stagger">
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="feature-card__title">
+            <span class="lang-en">Discovery History</span>
+            <span class="lang-es">Historial</span>
+          </h3>
+          <p class="feature-card__desc">
+            <span class="lang-en">Every fact is saved automatically. Search, filter, and revisit your curiosity trail.</span>
+            <span class="lang-es">Cada dato se guarda automáticamente. Busca, filtra y revisa tu camino de curiosidad.</span>
+          </p>
+        </div>
+
+        <div class="feature-card feature-card--accent">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3 class="feature-card__title">
+            <span class="lang-en">Saved Collection</span>
+            <span class="lang-es">Colección Guardada</span>
+          </h3>
+          <p class="feature-card__desc">
+            <span class="lang-en">Bookmark your favorites and build your personal curiosity cabinet.</span>
+            <span class="lang-es">Guarda tus favoritos y construye tu gabinete personal de curiosidades.</span>
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+          </div>
+          <h3 class="feature-card__title">
+            <span class="lang-en">Beautiful Sharing</span>
+            <span class="lang-es">Compartir Elegante</span>
+          </h3>
+          <p class="feature-card__desc">
+            <span class="lang-en">Share facts as text or beautiful image cards. Spread knowledge around you.</span>
+            <span class="lang-es">Comparte datos como texto o hermosas tarjetas. Difunde conocimiento a tu alrededor.</span>
+          </p>
+        </div>
+
+        <div class="feature-card feature-card--accent">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3 class="feature-card__title">
+            <span class="lang-en">English & Spanish</span>
+            <span class="lang-es">Inglés y Español</span>
+          </h3>
+          <p class="feature-card__desc">
+            <span class="lang-en">Full bilingual experience. Discover in whichever language feels natural.</span>
+            <span class="lang-es">Experiencia bilingüe completa. Descubre en el idioma que te sea natural.</span>
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </div>
+          <h3 class="feature-card__title">
+            <span class="lang-en">Dark Mode</span>
+            <span class="lang-es">Modo Oscuro</span>
+          </h3>
+          <p class="feature-card__desc">
+            <span class="lang-en">A beautiful dark theme designed for comfortable reading, day or night.</span>
+            <span class="lang-es">Un hermoso tema oscuro diseñado para lectura cómoda, de día o de noche.</span>
+          </p>
+        </div>
+
+        <div class="feature-card feature-card--accent">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3 class="feature-card__title">
+            <span class="lang-en">No Account Needed</span>
+            <span class="lang-es">Sin Cuenta</span>
+          </h3>
+          <p class="feature-card__desc">
+            <span class="lang-en">Open the app and start discovering. No sign-ups, no setup. Just curiosity.</span>
+            <span class="lang-es">Abre la app y empieza a descubrir. Sin registros, sin configuración. Solo curiosidad.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="download">
+    <div class="cta-section__decor cta-section__decor--1"></div>
+    <div class="cta-section__decor cta-section__decor--2"></div>
+
+    <div class="container">
+      <h2 class="cta-section__title reveal">
+        <span class="lang-en">Your curiosity cabinet<br>starts here.</span>
+        <span class="lang-es">Tu gabinete de curiosidades<br>comienza aquí.</span>
+      </h2>
+      <p class="cta-section__subtitle reveal reveal-delay-1">
+        <span class="lang-en">Join the people who chose to learn something new every day.</span>
+        <span class="lang-es">Únete a quienes eligieron aprender algo nuevo cada día.</span>
+      </p>
+      <div class="cta-section__buttons reveal reveal-delay-2">
+        <a href="https://apps.apple.com/app/id6760915812" class="store-badge" target="_blank" rel="noopener">
+          <img src="assets/app-store-badge.svg" alt="Download on the App Store" width="168" height="56">
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=dev.armandojimenez.curio" class="store-badge" target="_blank" rel="noopener">
+          <img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="189" height="56">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">Curio</div>
+          <div class="footer__tagline">
+            <span class="lang-en">Facts Worth Knowing</span>
+            <span class="lang-es">Datos Que Vale La Pena Conocer</span>
+          </div>
+        </div>
+        <div class="footer__links">
+          <a href="https://armandojimenez.dev/apps/curio/privacy-policy.html?lang=en" class="footer__link lang-en" target="_blank" rel="noopener">Privacy Policy</a>
+          <a href="https://armandojimenez.dev/apps/curio/privacy-policy.html?lang=es" class="footer__link lang-es" target="_blank" rel="noopener">Política de Privacidad</a>
+          <a href="https://armandojimenez.dev/apps/curio/terms.html?lang=en" class="footer__link lang-en" target="_blank" rel="noopener">Terms of Service</a>
+          <a href="https://armandojimenez.dev/apps/curio/terms.html?lang=es" class="footer__link lang-es" target="_blank" rel="noopener">Términos de Servicio</a>
+          <a href="https://armandojimenez.dev" class="footer__link" target="_blank" rel="noopener">
+            <span class="lang-en">Support</span>
+            <span class="lang-es">Soporte</span>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 Curio. All rights reserved.</p>
+        <p class="footer__love">
+          <span class="lang-en">Made with love from Puerto Rico</span>
+          <span class="lang-es">Hecho con amor desde Puerto Rico</span>
+        </p>
+        <div class="footer__lang-links">
+          <a href="?lang=en" class="footer__lang-link" data-lang="en">English</a>
+          <a href="?lang=es" class="footer__lang-link" data-lang="es">Español</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
