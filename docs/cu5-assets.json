@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "sourceManifest": "l10n-pipeline/screenshots/cu5-manifest.json",
+  "sourceManifestSha256": "8227cbf8ffeca50e47813cde29b1fa514e964b9e3033fc00e12dc996a5dd73b8",
+  "generatedAt": "2026-08-09T16:24:17.020Z",
+  "protectedBaseline": {
+    "index.html": "8814d56d6513f044cfc3251e47a6eb651978338b36b76766885259a33488a3cf",
+    "style.css": "0d4cedb82eece84190b159f0fd871566817b619a975e0e2de1cd9fdf77ac304c",
+    "script.js": "e37b0571c9f5894fac335d1f1e0504341f258997e98236611a6bc347af9c3918",
+    "assets/app-store-badge.svg": "25178aeef6eb6b83b96f5f2d004eda3bffbb37122de64afbaef7107b384a4132",
+    "assets/google-play-badge.svg": "53407f55fb2ab5b0790b84927f142aaa6e76247ac52122dd528f9a0551db7619",
+    "assets/screenshots/en/hero.png": "5ef319d583c54051cbcd81e8b8814d2478ece6d4a46d887ff376883baf2f8055",
+    "assets/screenshots/es/hero.png": "afddada7c48d9b458a64d548a61c6f4eb91ad55d785005bd69da802a971a3e4f"
+  },
+  "assets": [
+    {
+      "locale": "en",
+      "kind": "hero",
+      "source": "assets/screenshots/en/hero.png",
+      "output": "assets/screenshots/en/hero.png",
+      "sha256": "5ef319d583c54051cbcd81e8b8814d2478ece6d4a46d887ff376883baf2f8055",
+      "frozen": true
+    },
+    {
+      "locale": "es",
+      "kind": "hero",
+      "source": "assets/screenshots/es/hero.png",
+      "output": "assets/screenshots/es/hero.png",
+      "sha256": "afddada7c48d9b458a64d548a61c6f4eb91ad55d785005bd69da802a971a3e4f",
+      "frozen": true
+    },
+    {
+      "locale": "fr",
+      "kind": "hero",
+      "source": "tools/screenshot-generator/data/images/1-phone-fr.png",
+      "output": "assets/screenshots/fr/hero.png",
+      "sha256": "31a743fe3ff6c759d36f0ebb84a64d138aae04d14aef47a913df7653a208db72",
+      "frozen": false
+    },
+    {
+      "locale": "fr",
+      "kind": "og",
+      "source": "tools/screenshot-generator/exports/fr/featured/featured_graphic_fr.png",
+      "output": "assets/og/fr.png",
+      "sha256": "7c40bdfab1525854ecb9acdac95418510f29cf64991254eae1cba61a7449fdff",
+      "frozen": false
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "hero",
+      "source": "tools/screenshot-generator/data/images/1-phone-pt-BR.png",
+      "output": "assets/screenshots/pt-BR/hero.png",
+      "sha256": "a24662ce5afe0c8a1ab97489c8a4aae6c98a4b150e12b026af2617d033781adf",
+      "frozen": false
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "og",
+      "source": "tools/screenshot-generator/exports/pt-BR/featured/featured_graphic_pt-BR.png",
+      "output": "assets/og/pt-BR.png",
+      "sha256": "7f43c6de603810024cdf54c96b3805450a8155a6703124678cd5bb3a468be669",
+      "frozen": false
+    },
+    {
+      "locale": "id",
+      "kind": "hero",
+      "source": "tools/screenshot-generator/data/images/1-phone-id.png",
+      "output": "assets/screenshots/id/hero.png",
+      "sha256": "b99f5aee6d5bc83594bbf6d2bbd1bf2e0022fbdc78538e80436b6c52567be3c1",
+      "frozen": false
+    },
+    {
+      "locale": "id",
+      "kind": "og",
+      "source": "tools/screenshot-generator/exports/id/featured/featured_graphic_id.png",
+      "output": "assets/og/id.png",
+      "sha256": "9ce4f088bae11927420bf6efa4bdfb1c8276fd480e52b28d97a1de5e4ee8be56",
+      "frozen": false
+    },
+    {
+      "locale": "tr",
+      "kind": "hero",
+      "source": "tools/screenshot-generator/data/images/1-phone-tr.png",
+      "output": "assets/screenshots/tr/hero.png",
+      "sha256": "2afe1f9a1057dc2680119f65b8c393957ee119ac006020050c0203e4a57d18c9",
+      "frozen": false
+    },
+    {
+      "locale": "tr",
+      "kind": "og",
+      "source": "tools/screenshot-generator/exports/tr/featured/featured_graphic_tr.png",
+      "output": "assets/og/tr.png",
+      "sha256": "3c26c75de0ed80134ba99f461d0e7797b98557b62c7570cce4d4326cbba43137",
+      "frozen": false
+    },
+    {
+      "locale": "de",
+      "kind": "hero",
+      "source": "tools/screenshot-generator/data/images/1-phone-de.png",
+      "output": "assets/screenshots/de/hero.png",
+      "sha256": "4aa612a502851c05eb7210f4963426d558831682bc697706a9e69678b61f32f7",
+      "frozen": false
+    },
+    {
+      "locale": "de",
+      "kind": "og",
+      "source": "tools/screenshot-generator/exports/de/featured/featured_graphic_de.png",
+      "output": "assets/og/de.png",
+      "sha256": "c4af7c0013b6ac792034485e0f653da9692e984a0363a75d39dc0fdc5575467b",
+      "frozen": false
+    },
+    {
+      "locale": "it",
+      "kind": "hero",
+      "source": "tools/screenshot-generator/data/images/1-phone-it.png",
+      "output": "assets/screenshots/it/hero.png",
+      "sha256": "2cd5e7a69e5f6b779b34293a86962febc98fb6700d2fc3d206c1cef4661e053e",
+      "frozen": false
+    },
+    {
+      "locale": "it",
+      "kind": "og",
+      "source": "tools/screenshot-generator/exports/it/featured/featured_graphic_it.png",
+      "output": "assets/og/it.png",
+      "sha256": "5b8b6ade966d5ba21ac747b79d1e7afbd3b194eae6e6298e87a434fc336a1037",
+      "frozen": false
+    },
+    {
+      "locale": "pl",
+      "kind": "hero",
+      "source": "tools/screenshot-generator/data/images/1-phone-pl.png",
+      "output": "assets/screenshots/pl/hero.png",
+      "sha256": "df3f334866fc61518865fd0bd03dc0a48c5bbab66032ba6a2244050f30e40895",
+      "frozen": false
+    },
+    {
+      "locale": "pl",
+      "kind": "og",
+      "source": "tools/screenshot-generator/exports/pl/featured/featured_graphic_pl.png",
+      "output": "assets/og/pl.png",
+      "sha256": "56e06cd04d829c4ca99e6f554365f1d22b207c0f004ff0f33477bfa41c92bbb5",
+      "frozen": false
+    },
+    {
+      "locale": "ja",
+      "kind": "hero",
+      "source": "tools/screenshot-generator/data/images/1-phone-ja.png",
+      "output": "assets/screenshots/ja/hero.png",
+      "sha256": "bb6a883a388d1d607299d8925fbb48710321c4bde63dc603a702ec36f97df1fb",
+      "frozen": false
+    },
+    {
+      "locale": "ja",
+      "kind": "og",
+      "source": "tools/screenshot-generator/exports/ja/featured/featured_graphic_ja.png",
+      "output": "assets/og/ja.png",
+      "sha256": "538788bd28b624bbd94a7f6cb010acc5fa01d5d5b71dd771bb7341821a68f6dc",
+      "frozen": false
+    },
+    {
+      "locale": "ko",
+      "kind": "hero",
+      "source": "tools/screenshot-generator/data/images/1-phone-ko.png",
+      "output": "assets/screenshots/ko/hero.png",
+      "sha256": "4b432272bae39071ce96aff388ffb195f5150d8670c8b27cdc26051680db1171",
+      "frozen": false
+    },
+    {
+      "locale": "ko",
+      "kind": "og",
+      "source": "tools/screenshot-generator/exports/ko/featured/featured_graphic_ko.png",
+      "output": "assets/og/ko.png",
+      "sha256": "ad80407e884193ee3bcd459e4a1026a5cfc39deb9d97a0aa58bc4fa41d76a86c",
+      "frozen": false
+    }
+  ]
+}

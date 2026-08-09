@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-08-09",
+  "viewports": [
+    { "requested": { "width": 390, "height": 844 }, "documentClientWidth": 375 },
+    { "requested": { "width": 640, "height": 900 }, "documentClientWidth": 625 },
+    { "requested": { "width": 768, "height": 1024 }, "documentClientWidth": 753 },
+    { "requested": { "width": 960, "height": 1024 }, "documentClientWidth": 945 },
+    { "requested": { "width": 1440, "height": 1000 }, "documentClientWidth": 1425 }
+  ],
+  "locales": ["en", "es", "fr", "pt-BR", "id", "tr", "de", "it", "pl", "ja", "ko"],
+  "mobile": {
+    "routesChecked": 11,
+    "horizontalOverflowFailures": 0,
+    "missingHeroImages": 0,
+    "wrongHeroDimensions": 0,
+    "heroDimensions": { "width": 1358, "height": 2906 },
+    "storeBadgesPerRoute": 4,
+    "faqItemsPerRoute": 3,
+    "scrolledPickerWidth": 96,
+    "scrolledPickerDownloadGap": 4
+  },
+  "tablet": {
+    "viewportsChecked": 3,
+    "routesPerViewport": 11,
+    "horizontalOverflowFailures": 0,
+    "footerOverflowFailures": 0,
+    "newLocaleHeroColumns": 1
+  },
+  "desktop": {
+    "routesChecked": 11,
+    "horizontalOverflowFailures": 0,
+    "heroRenderedWidth": 340,
+    "heroRenderedHeight": 728
+  },
+  "interactions": {
+    "languagePickerNavigated": true,
+    "firstDemoDistinctFactCards": 3,
+    "secondDemoDistinctFactCards": 3,
+    "secondDemoTopic": "poulpes",
+    "focusAfterResults": "demo-again",
+    "focusAfterReset": "demo-btn",
+    "demoLiveRegion": "polite",
+    "toneTabsUpdatedContent": true,
+    "toneTabPressedStateUpdated": true,
+    "faqExpanded": true,
+    "consoleErrors": 0
+  },
+  "accessibility": {
+    "reducedMotionMatched": true,
+    "reducedMotionHeroOpacity": 1,
+    "reducedMotionRevealOpacity": 1,
+    "japaneseFont": "Noto Sans JP",
+    "koreanFont": "Noto Sans KR",
+    "skipLinkPresent": true,
+    "mainLandmarkPresent": true
+  },
+  "captures": [
+    "fr-mobile-hero.png",
+    "fr-mobile-nav-scrolled.png",
+    "fr-tablet-hero.png",
+    "fr-tablet-footer.png",
+    "fr-desktop-hero.png",
+    "fr-desktop-faq.png",
+    "ja-mobile-hero.png",
+    "ko-mobile-hero.png"
+  ],
+  "links": {
+    "englishPrivacy": 200,
+    "englishTerms": 200,
+    "spanishPrivacy": 200,
+    "spanishTerms": 200,
+    "support": 200
+  }
+}
