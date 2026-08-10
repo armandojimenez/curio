@@ -3,6 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Keep links from the original ?lang= routing scheme on the current locale pages.
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var requested = (params.get('lang') || '').toLowerCase().replace(/_/g, '-');
+      if (!requested) return;
+
+      var routes = ['en', 'es', 'fr', 'pt-br', 'id', 'tr', 'de', 'it', 'pl', 'ja', 'ko'];
+      var aliases = {
+        'pt': 'pt-br',
+        'pt-br': 'pt-br',
+        'es-419': 'es',
+      };
+      var route = aliases[requested] || requested;
+      if (!routes.includes(route)) {
+        var language = requested.split('-')[0];
+        route = routes.includes(language) ? language : '';
+      }
+      if (!route) return;
+
+      var pathname = window.location.pathname
+        .replace(/\/index\.html$/, '/')
+        .replace(/\/+$/, '');
+      var segments = pathname.split('/');
+      if (routes.includes(segments[segments.length - 1])) segments.pop();
+
+      params.delete('lang');
+      var target = new URL(window.location.href);
+      target.pathname = (segments.join('/') || '') + '/' + route + '/';
+      target.search = params.toString();
+      if (target.href !== window.location.href) window.location.replace(target.href);
+    }());
+  </script>
   <title>豆知識と面白い事実 | Curio</title>
   <meta name="description" content="気になるテーマを入力すると、役立つ背景付きの豆知識を必ず3つ発見できます。5つの語り口から選び、面白い事実を保存・共有して、短時間で新しいことを学べます。">
   <meta name="robots" content="index,follow,max-image-preview:large">

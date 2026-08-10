@@ -74,6 +74,14 @@ check(JSON.stringify(PUBLISHED_LOCALES) === JSON.stringify(EXPECTED_LOCALES), 'P
 check(routeSet.size === PUBLISHED_LOCALES.length, 'Locale routes must be unique.');
 check(new Set(PUBLISHED_LOCALES.map((locale) => locale.tag)).size === PUBLISHED_LOCALES.length, 'Locale tags must be unique.');
 check(Object.keys(content).length === PUBLISHED_LOCALES.length, 'Content and publication locale counts differ.');
+
+const rootHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+check(rootHtml.includes("params.get('lang')"), 'Root page must preserve the legacy ?lang= locale links.');
+check(rootHtml.includes("window.location.replace(target.href)"), 'Legacy ?lang= links must redirect before rendering the old selector.');
+for (const locale of PUBLISHED_LOCALES) {
+  check(rootHtml.includes(`'${locale.route}'`), `Legacy language router is missing route: ${locale.route}`);
+}
+
 for (const locale of PUBLISHED_LOCALES.filter((item) => item.tag !== 'en' && item.tag !== 'es')) {
   const demos = interactive[locale.tag]?.demos || [];
   check(demos.length >= 2, `${locale.tag}: interactive demo needs at least two topics.`);

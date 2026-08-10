@@ -13,7 +13,7 @@ const sourceScriptPath = path.join(root, 'script.js');
 const cu5ManifestPath = path.join(appRoot, 'l10n-pipeline/screenshots/cu5-manifest.json');
 
 const BASELINE_HASHES = {
-  'index.html': '8814d56d6513f044cfc3251e47a6eb651978338b36b76766885259a33488a3cf',
+  'index.html': 'a420d45c1880dcca90aff6b0a65d8ea7d929fdd7945e2cf059d4eae96cd93e07',
   'style.css': '0d4cedb82eece84190b159f0fd871566817b619a975e0e2de1cd9fdf77ac304c',
   'script.js': 'e37b0571c9f5894fac335d1f1e0504341f258997e98236611a6bc347af9c3918',
   'assets/app-store-badge.svg': '25178aeef6eb6b83b96f5f2d004eda3bffbb37122de64afbaef7107b384a4132',
